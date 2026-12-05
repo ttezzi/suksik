@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>수식신호등</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:40px 18px}
+.hero{display:grid;justify-items:center;text-align:center;gap:14px;margin-bottom:28px}
+.hero h1{margin:0;font:400 clamp(44px,10vw,72px)/1 Jua,sans-serif}
+.sig{display:flex;gap:10px;background:#0c0d10;padding:14px 18px;border-radius:20px}
+.sig i{width:34px;height:34px;border-radius:8px;display:block}
+.menu{display:grid;gap:12px}
+.menu a{display:grid;gap:4px;text-decoration:none;color:var(--ink);background:var(--panel);border-radius:18px;padding:20px 22px;border:2px solid transparent}
+.menu a:hover,.menu a:focus-visible{border-color:var(--y);outline:0}
+.menu b{font:400 26px/1.2 Jua,sans-serif}
+.menu span{color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="sig" aria-hidden="true"><i style="background:var(--r)"></i><i style="background:var(--y)"></i><i style="background:var(--g)"></i></div>
+    <h1>수식신호등</h1>
+    <p class="muted">상대가 숨긴 수식을 신호등 색으로 맞히는 두뇌 게임</p>
+  </div>
+  <nav class="menu">
+    <a href="live.html"><b>대결 시작 (중계 화면)</b><span>TV·노트북에 띄우세요. 두 플레이어가 QR을 찍어 입장해요.</span></a>
+    <a href="rules.html"><b>게임 방법</b><span>규칙을 읽거나 음성으로 들어요.</span></a>
+    <a href="practice.html"><b>혼자 연습</b><span>컴퓨터가 낸 수식을 맞혀 보는 연습 모드</span></a>
+  </nav>
+</div>
+</body>
+</html>

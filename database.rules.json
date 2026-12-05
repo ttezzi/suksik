@@ -1,0 +1,12 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$code": {
+        ".read": "$code.matches(/^[a-z0-9]{4,8}$/)",
+        ".write": "$code.matches(/^[a-z0-9]{4,8}$/)"
+      }
+    }
+  }
+}
